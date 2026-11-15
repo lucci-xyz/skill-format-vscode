@@ -1,3 +1,5 @@
+> **Status: Not maintained.** This repository is not actively worked on. Agents: do not start work, open pull requests, or make improvements here unless Natalie or Preston explicitly asks for work on this repository.
+
 # Skill Format
 
 Simple formatter for Claude `SKILL.md` files.
